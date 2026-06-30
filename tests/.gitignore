@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+.env
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
